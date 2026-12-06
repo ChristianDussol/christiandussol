@@ -4,7 +4,7 @@
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
 <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white" />
 
-## Director of Engineering at teciem | Cloud Native x AI Native x Financial Services
+## Director of Engineering at Teciem | Cloud Native x AI Native x Financial Services
 
 I focus on cloud-native, AI-native & computing technologies for financial services
 
